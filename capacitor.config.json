@@ -1,6 +1,6 @@
 {
   "appId": "com.kidneycare.tracker",
   "appName": "Kidney Care",
-  "plugins": { "Assets": { "inputs": { "icon": "assets/icon.png" } } }
+  "plugins": { "Assets": { "inputs": { "icon": "assets/icon.jpeg" } } }
   "webDir": "www"
 }
